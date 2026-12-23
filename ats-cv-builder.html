@@ -1192,8 +1192,8 @@ class Component extends DCLogic {
     const checks=C.map(([label,ok,good,bad])=>({label,ok,tip:ok?good:bad}));
     let base=checks.filter(c=>c.ok).length/checks.length*100;
     let matched=[],missing=[],pct=null;const jd=String(opt.jd!=null?opt.jd:(this.state.jd||'')).trim();
-    if(jd){const toks=(jd.toLowerCase().match(/[a-z][a-z0-9+#.\-]{1,}/g)||[]).map(t=>t.replace(/[.\-]+$/,'')).filter(t=>t.length>2&&!STOP.has(t));
-      const f={};toks.forEach(t=>f[t]=(f[t]||0)+1);const big={};const tw=jd.toLowerCase().match(/[a-z][a-z0-9+#]+/g)||[];for(let i=0;i<tw.length-1;i++){if(STOP.has(tw[i])||STOP.has(tw[i+1])||tw[i].length<3||tw[i+1].length<3)continue;const k=tw[i]+' '+tw[i+1];big[k]=(big[k]||0)+1;}
+    if(jd){const CO=new Set(String(opt.company||'').toLowerCase().match(/[a-z0-9]+/g)||[]);const NZ=new Set(['hiring','hire','hires','seeking','opportunity','position','apply','applicants','salary','benefits']);const bad=t=>STOP.has(t)||CO.has(t)||NZ.has(t);const toks=(jd.toLowerCase().match(/[a-z][a-z0-9+#.\-]{1,}/g)||[]).map(t=>t.replace(/[.\-]+$/,'')).filter(t=>t.length>2&&!bad(t));
+      const f={};toks.forEach(t=>f[t]=(f[t]||0)+1);const big={};const tw=jd.toLowerCase().match(/[a-z][a-z0-9+#]+/g)||[];for(let i=0;i<tw.length-1;i++){if(bad(tw[i])||bad(tw[i+1])||tw[i].length<3||tw[i+1].length<3)continue;const k=tw[i]+' '+tw[i+1];big[k]=(big[k]||0)+1;}
       const kws=[...Object.entries(big).filter(([k,v])=>v>1).map(([k])=>k),...Object.entries(f).sort((a,b)=>b[1]-a[1]).map(([k])=>k)].filter((k,i,a)=>a.indexOf(k)===i).slice(0,28);
       kws.forEach(k=>(text.includes(k)?matched:missing).push(k));pct=kws.length?Math.round(matched.length/kws.length*100):0;base=base*.65+pct*.35;}
     return {score:Math.round(base),checks,matched,missing,pct};}
@@ -1352,7 +1352,7 @@ ensurePay(){if(typeof window.SKC_PAY==='function'&&typeof window.SKC_SUBSCRIBE==
       isJd:v==='jd',navJd:pill(v==='jd'),goJd:()=>{if(location.hash)history.replaceState(null,'',location.pathname);if(!this.hasBase()){this.setState({needCv:true});return;}const sh=s.jdShow&&s.cvs.some(c=>c.id===s.jdShow)?s.jdShow:((s.cvs.find(c=>!c.jdFor)||s.cvs[0]||{}).id||null);const sc=s.cvs.find(c=>c.id===sh);this._jdKey='';this.setState({afterCv:null,needCv:false,view:'jd',jdShow:sh,jd:sc&&sc.jdFor?((sc.cover||{}).jd||''):s.jd});window.scrollTo(0,0);},
       ...(()=>{const bases=s.cvs.filter(c=>!c.jdFor);const showId=s.jdShow&&s.cvs.some(c=>c.id===s.jdShow)?s.jdShow:((bases[0]||s.cvs[0]||{}).id);const jc=s.cvs.find(c=>c.id===showId);const tail=!!(jc&&jc.jdFor);const baseCv=tail?s.cvs.find(c=>c.id===jc.jdFor.base):null;
         const show=(c)=>{this._jdKey='';this.setState({jdShow:c.id,cur:c.id,jd:c.jdFor?((c.cover||{}).jd||''):this.state.jd});};
-        const A=tail&&s.jd?this.ats(jc):null;const B=tail&&baseCv&&s.jd?this.ats(baseCv):null;
+        const jcCo=tail?String(((jc.cover||{}).company)||(jc.jdFor&&jc.label?String(jc.label).split('·').pop():'')).trim():'';const A=tail&&s.jd?this.ats(jc,{company:jcCo}):null;const B=tail&&baseCv&&s.jd?this.ats(baseCv,{company:jcCo}):null;
         const tg=on=>'background:'+(on?'#FFFFFF':'transparent')+';color:'+(on?'#042D7C':'#5B6B7F')+';border:none;border-radius:999px;padding:7px 14px;font:inherit;font-weight:900;font-size:13px;cursor:pointer';
         const chip=on=>'background:'+(on?'rgba(175,196,255,.14)':'rgba(4,45,124,0.03)')+';color:#042D7C;border:'+(on?'2px solid #042D7C':'1px solid rgba(4,45,124,0.105)')+';border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;font-size:13px;cursor:pointer';
         const baseSel=tail?(baseCv&&baseCv.id):showId;

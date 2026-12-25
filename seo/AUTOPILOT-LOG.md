@@ -31,4 +31,7 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 | Bing Places / Apple Business | n/a | skipped: online-only business | 2026-12-26 |
 
 ## Runs
+- 2026-12-26 Sat (AI search): 2-min check ok: site, robots.txt, 3 sitemaps and all 103 sitemap URLs answer 200; build ok (99 SEO pages, 113 HTML files). Facts check: 99 templates, 7 Europass designs, 2-day free trial, Skilleaze Global LLP consistent on site and llms.txt.
+- Improved one direct answer: added a visible "Where can I make a Europass CV?" answer (names the official EU Europass site, then this builder: 7 designs, no account, 2-day trial) above the disclaimer on /europass-cv-builder. Sent via IndexNow.
+- Listing follow-up: nothing to follow up, no listings exist until Muneez approves the listing text. Noted for Wednesday: /zzC.html shares its title with /ats-cv-builder (not in sitemap; check if it should be noindex).
 - 2026-12-26 setup: applied cvbuilder-seo-ready.patch (wave 1: 8 cities x 10 services = 80 service pages + 8 city pages + 10 service hubs + /locations), 3 First guides, /about facts page, llms.txt, robots.txt with AI bots, JSON-LD on home/tailor/europass/ATS checker, canonical on /tailor, Europass disclaimer, IndexNow key.

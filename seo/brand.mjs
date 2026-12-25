@@ -37,6 +37,10 @@ export const B = {
  "foot": "Skilleaze CV Builder, by Skilleaze Global LLP.",
  "footLinks": [
   [
+   "About",
+   "/about"
+  ],
+  [
    "Skilleaze",
    "https://www.skilleaze.com/"
   ]

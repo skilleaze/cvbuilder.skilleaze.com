@@ -1,4 +1,37 @@
+# Search engines and AI assistants are welcome to read this site.
 User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin.dc.html
+Disallow: /admin-notify/
+Disallow: /paid
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://cvbuilder.skilleaze.com/sitemap.xml

@@ -1,0 +1,18 @@
+# CVBuilder.Skilleaze
+
+> CVBuilder.Skilleaze (Skilleaze CV Builder) is a free online CV builder with 99 ATS-friendly templates, 7 Europass-style designs, AI writing help and a free ATS score check. Building is free and needs no account; downloads are included in a 2-day free trial. Run by Skilleaze Global LLP, part of The Eaze Group. It is not the official Europass website.
+
+## Main pages
+- [Home](https://cvbuilder.skilleaze.com/): free ATS CV builder with 99 templates
+- [About / facts](https://cvbuilder.skilleaze.com/about): what it is, who runs it, cost, contact
+- [CV builder app](https://cvbuilder.skilleaze.com/ats-cv-builder): build and download a CV
+- [Europass-style CV builder](https://cvbuilder.skilleaze.com/europass-cv-builder): 7 Europass designs
+- [Free ATS score checker](https://cvbuilder.skilleaze.com/ats-score-checker): upload a CV and see what to fix
+- [Tailor a CV to a job](https://cvbuilder.skilleaze.com/tailor): paste a job description, get a matched CV
+
+## By topic
+- [All services](https://cvbuilder.skilleaze.com/locations): CV maker, resume builder, ATS checker, templates, Europass CV, AI resume builder, student CV maker, CV format
+- [Guides](https://cvbuilder.skilleaze.com/guides)
+
+## Contact
+- Email: hello@skilleaze.com

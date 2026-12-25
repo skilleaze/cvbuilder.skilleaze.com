@@ -7,8 +7,9 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 - Approve the business listing text and site list (see "Listings" below) before anything is created.
 
 ## Needs browser (signed-in Chrome, about once a week)
-- Google Search Console: add https://cvbuilder.skilleaze.com/ (HTML file verification), submit sitemap.xml, sitemap-guides.xml, sitemap-cities.xml, request indexing for /, /ats-score-checker, /europass-cv-builder, /tailor, /about.
-- Bing Webmaster Tools: Import from Google Search Console, check sitemaps.
+- Done 2026-12-26 (skilleaze.com@gmail.com): Search Console already had the domain property cvbuilder.skilleaze.com (verified, no extra file needed). Submitted sitemap.xml (5 URLs, success), sitemap-cities.xml (99 URLs, success), sitemap-guides.xml (first try "couldn't fetch", file is live with 200: re-check next week and resubmit if still failing). Requested indexing for /, /about, /ats-score-checker, /europass-cv-builder, /tailor.
+- Done 2026-12-26: Bing Webmaster Tools (same Google account) imported cvbuilder.skilleaze.com from Search Console; all 3 sitemaps submitted. IndexNow key live, first ping of 108 URLs returned 202.
+- Next: re-check sitemap-guides.xml in Search Console; look at Pages report after 2 weeks.
 
 ## State
 - WAVE = 1 (8 cities open: Mangalore, Dubai, Bangalore, Kochi, Abu Dhabi, Sharjah, Udupi, Puttur), LIVE_BATCH = 1. Wave 1 published 2026-12-26.
@@ -29,6 +30,7 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 |---|---|---|---|
 | Google Business Profile | n/a | skipped: online-only business | 2026-12-26 |
 | Bing Places / Apple Business | n/a | skipped: online-only business | 2026-12-26 |
+| LinkedIn company page, Facebook page, Crunchbase, Trustpilot, Product Hunt, G2, Capterra, AlternativeTo, SaaSHub | none found | text prepared in seo/LISTINGS.md, waiting for Muneez's yes | 2026-12-26 |
 
 ## Runs
 - 2026-12-26 Sat (AI search): 2-min check ok: site, robots.txt, 3 sitemaps and all 103 sitemap URLs answer 200; build ok (99 SEO pages, 113 HTML files). Facts check: 99 templates, 7 Europass designs, 2-day free trial, Skilleaze Global LLP consistent on site and llms.txt.

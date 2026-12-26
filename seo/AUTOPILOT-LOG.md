@@ -33,6 +33,9 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 | LinkedIn company page, Facebook page, Crunchbase, Trustpilot, Product Hunt, G2, Capterra, AlternativeTo, SaaSHub | none found | text prepared in seo/LISTINGS.md, waiting for Muneez's yes | 2026-12-26 |
 
 ## Runs
+- 2026-12-26 Sat 07:04 scheduled run (AI search): 2-min check ok (site, robots.txt, 3 sitemaps, llms.txt, /about all 200; build ok, 99 SEO pages, 113 HTML files). Facts (99 templates, 7 Europass designs, 2-day free trial, Skilleaze Global LLP) match on home, /about, Europass page and llms.txt.
+- Improved one direct answer: added "What is a good free ATS CV builder?" as the first FAQ on the home page (the canonical for /ats-cv-builder), with a link to /ats-score-checker. Checked at phone and desktop size; sent via IndexNow.
+- Listing follow-up: none possible, still waiting for Muneez's yes on seo/LISTINGS.md. Still open for Wednesday: /zzC.html and /admin pages share titles with other pages.
 - 2026-12-26 Sat (AI search): 2-min check ok: site, robots.txt, 3 sitemaps and all 103 sitemap URLs answer 200; build ok (99 SEO pages, 113 HTML files). Facts check: 99 templates, 7 Europass designs, 2-day free trial, Skilleaze Global LLP consistent on site and llms.txt.
 - Improved one direct answer: added a visible "Where can I make a Europass CV?" answer (names the official EU Europass site, then this builder: 7 designs, no account, 2-day trial) above the disclaimer on /europass-cv-builder. Sent via IndexNow.
 - Listing follow-up: nothing to follow up, no listings exist until Muneez approves the listing text. Noted for Wednesday: /zzC.html shares its title with /ats-cv-builder (not in sitemap; check if it should be noindex).

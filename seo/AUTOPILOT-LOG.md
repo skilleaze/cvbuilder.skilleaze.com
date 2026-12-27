@@ -5,6 +5,7 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 ## Needs Muneez
 - Answer the 4 questions in AUTOPILOT.md section 10 (trial + 99 templates still right? point skilleaze.com tool pages here? which countries after batch 1? real results/photos/reviews we may use?).
 - Approve the business listing text and site list (see "Listings" below) before anything is created.
+- Say yes (or change) the social plan for 28 Dec to 1 Jan below. Nothing is scheduled by this task until you have seen a first week; your daily promo task in Metricool (skilleaze.global) keeps posting as before.
 
 ## Needs browser (signed-in Chrome, about once a week)
 - Done 2026-12-26 (skilleaze.com@gmail.com): Search Console already had the domain property cvbuilder.skilleaze.com (verified, no extra file needed). Submitted sitemap.xml (5 URLs, success), sitemap-cities.xml (99 URLs, success), sitemap-guides.xml (first try "couldn't fetch", file is live with 200: re-check next week and resubmit if still failing). Requested indexing for /, /about, /ats-score-checker, /europass-cv-builder, /tailor.
@@ -17,6 +18,21 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 - Guides open: best-career-advisory-in-dubai, best-job-site-for-gulf-jobs, best-ai-job-search-tools (published 2026-12-26). First Later guide not before 2027-01-26, then at most one a week.
 - IndexNow key file: /988ad13be2834a64b1f4ff6b78cc4de6.txt. Send changed URLs with `node seo/indexnow.mjs /path ...` after each publish.
 - Build: Vercel runs `node seo/build.mjs` and serves `dist/`. Commit author must be `Muneez Ahmed <326057624+skilleaze@users.noreply.github.com>`.
+
+## Social plan, week of 28 Dec 2026 (draft, not scheduled)
+Mix from section 6: 2 teach, 1 product, 1 guide link, 1 question. Facts only from section 2 and the live site. No phone or WhatsApp numbers. Words to be changed per network.
+- Mon 28 Dec, teach: "3 things that make an ATS skip your CV" (tables and text boxes, missing job title words, photos/graphics in the header). Link: cvbuilder.skilleaze.com/ats-score-checker
+- Tue 29 Dec, teach: "CV or Europass CV: which one does the job ask for?" (Europass for EU applications; note we are not the official Europass site). Link: /europass-cv-builder
+- Wed 30 Dec, product: screen recording of building a CV from the free builder: pick one of 99 ATS templates, AI writing help, no account to build. Link: cvbuilder.skilleaze.com
+- Thu 31 Dec, guide: "Looking at Gulf jobs in 2027? Search several countries in one place" from /guides/best-job-site-for-gulf-jobs (same-group line kept).
+- Fri 1 Jan, question: "New year, new job? What is the one thing you'd change on your CV first?" (poll: summary / skills / layout / tailoring per job).
+
+## Weekly summary (Sun 27 Dec 2026)
+- Live: wave 1 (8 cities, 99 SEO pages), 3 First guides, /about, llms.txt; all 108 sitemap URLs answer 200.
+- Search Console and Bing set up 26 Dec; 3 sitemaps sent (sitemap-guides.xml to re-check), IndexNow working.
+- AI answers: home FAQ now answers "What is a good free ATS CV builder?", Europass page answers "Where can I make a Europass CV?".
+- Fixed today: robots.txt let named bots into /admin and /paid and did not list sitemap-cities.xml; now one shared group.
+- Waiting on you: listing text yes, the 4 setup questions, this social plan. Next growth test Mon 11 Jan.
 
 ## Test questions for AI search (ask monthly in ChatGPT, Claude, Gemini, Copilot, Perplexity)
 - What is a good free ATS CV builder?
@@ -33,6 +49,9 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 | LinkedIn company page, Facebook page, Crunchbase, Trustpilot, Product Hunt, G2, Capterra, AlternativeTo, SaaSHub | none found | text prepared in seo/LISTINGS.md, waiting for Muneez's yes | 2026-12-26 |
 
 ## Runs
+- 2026-12-27 Sun 07:04 scheduled run (social plan + weekly summary): 2-min check ok (site, robots.txt, 3 sitemaps, llms.txt, all 108 sitemap URLs 200; build ok, 99 SEO pages, 113 HTML files). Fault fixed: robots.txt named-bot groups overrode the * Disallow lines (Googlebot etc. could crawl /admin, /paid, /api/), and sitemap-cities.xml was missing; merged into one group and added the sitemap line.
+- Social: daily promo task already posts to skilleaze.global via Metricool (nothing scheduled yet for 27 Dec at 07:04, normal: it schedules in the afternoon). Did not make a second one. Wrote next week's 5-post plan above as a draft for Muneez; nothing scheduled.
+- Weekly summary written above. No page content changed today. Still open for Wednesday: /zzC.html and /admin pages share titles with other pages.
 - 2026-12-26 Sat 07:04 scheduled run (AI search): 2-min check ok (site, robots.txt, 3 sitemaps, llms.txt, /about all 200; build ok, 99 SEO pages, 113 HTML files). Facts (99 templates, 7 Europass designs, 2-day free trial, Skilleaze Global LLP) match on home, /about, Europass page and llms.txt.
 - Improved one direct answer: added "What is a good free ATS CV builder?" as the first FAQ on the home page (the canonical for /ats-cv-builder), with a link to /ats-score-checker. Checked at phone and desktop size; sent via IndexNow.
 - Listing follow-up: none possible, still waiting for Muneez's yes on seo/LISTINGS.md. Still open for Wednesday: /zzC.html and /admin pages share titles with other pages.

@@ -86,7 +86,7 @@ function servicePage(s, c) {
   const rel = [1, 2, 3, 4].map((n) => SERVICES[(i + n) % SERVICES.length]).filter((r) => r !== s);
   return page({ url, title: `${h1} | ${B.name}`, desc: trim(`${h1}. ${s.lead} ${B.descEnd}`, 158), h1, lead: s.lead, eyebrow: `${c.name}, ${c.country}`, trail: [["Home", "/"], [c.name, "/" + c.slug], [s.name, url]],
     body: `<section class="cp-sec"><div class="cp-w cp-two"><h2>${esc(pick(url, B.whatHeads))}</h2><div><p>${esc(s.what)}</p></div></div></section>
-<section class="cp-sec cp-alt"><div class="cp-w cp-two"><h2>${esc(s.name)} for ${esc(c.name)}</h2><div>${localText(c, url)}</div></div></section>
+<section class="cp-sec cp-alt"><div class="cp-w cp-two"><h2>${esc(s.name)} for ${esc(c.name)}</h2><div>${localText(c, url)}${c.more ? `<p>${esc(c.more)}</p>` : ""}</div></div></section>
 <section class="cp-sec"><div class="cp-w"><h2>What you get</h2>${cards(s.get)}</div></section>
 <section class="cp-sec cp-alt"><div class="cp-w"><h2>${esc(B.useHead.replace("{city}", c.name))}</h2>${cards(uses(c))}</div></section>
 ${faqs(f)}

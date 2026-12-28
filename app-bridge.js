@@ -38,10 +38,39 @@
     }
   }
 
+  // Sticky trial bars and short price lines rendered by the builder.
+  var BAR_RX = /\/\s?month|days free|free trial|cancel anytime/i;
+  function hideBars() {
+    if (!document.body) return;
+    var SKIP = /^(SCRIPT|STYLE|TEXTAREA|TEMPLATE|NOSCRIPT|X-DC|HELMET|INPUT)$/;
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n, hits = [];
+    while ((n = w.nextNode())) {
+      var pe = n.parentElement;
+      if (!pe || !BAR_RX.test(n.nodeValue || '') || pe.isContentEditable) continue;
+      if (SKIP.test(pe.tagName) || pe.closest('script,style,template,textarea,x-dc,helmet,[contenteditable]')) continue;
+      if (!pe.getClientRects().length) continue;
+      hits.push(pe);
+    }
+    hits.forEach(function (el) {
+      if (!el || el.closest('[data-sk-app-hide]') || el.closest('#sk-app-note')) return;
+      var x = el, box = null;
+      for (var i = 0; x && x !== document.body && i < 7; i++, x = x.parentElement) {
+        var pos = getComputedStyle(x).position;
+        if (pos === 'fixed' || pos === 'sticky') { box = x; break; }
+      }
+      if (!box && (el.textContent || '').length < 160) box = el;
+      if (!box) [].forEach.call(el.childNodes, function (t) {
+        if (t.nodeType === 3 && BAR_RX.test(t.nodeValue)) t.nodeValue = t.nodeValue.replace(/[^.!?]*(\/\s?month|days free|free trial|cancel anytime)[^.!?]*[.!?]?/gi, '');
+      });
+      if (box) box.setAttribute('data-sk-app-hide', '');
+    });
+  }
+
   // Checkout is replaced by a short note. Plans are not sold in the app.
   function note() {
     return new Promise(function (res) {
       var o = document.createElement('div');
+      o.id = 'sk-app-note';
       o.style.cssText = 'position:fixed;inset:0;z-index:2147483600;background:rgba(3,8,24,.72);display:flex;align-items:center;justify-content:center;padding:22px;font-family:Lato,system-ui,sans-serif';
       o.innerHTML = '<div style="width:100%;max-width:400px;background:#0A1638;color:#E6ECF7;border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:26px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px">' +
         '<div style="font-size:19px;font-weight:900;color:#fff">Downloads need an active plan</div>' +
@@ -55,12 +84,12 @@
     try { Object.defineProperty(window, k, { configurable: true, get: function () { return note; }, set: function () {} }); } catch (e) {}
   });
 
-  // Links that start a trial lose the trial parameter.
+  // Buttons and links that start a paid trial are hidden.
   function fixLinks() {
-    var a = document.querySelectorAll('a[href]');
+    var a = document.querySelectorAll('a,button');
     for (var i = 0; i < a.length; i++) {
-      var h = a[i].getAttribute('href');
-      if (/[?&]trial=1/.test(h)) a[i].setAttribute('href', h.replace(/([?&])trial=1&?/, '$1').replace(/[?&]$/, ''));
+      var h = a[i].getAttribute('href') || '';
+      if (/[?&]trial=1/.test(h) || /free trial|start (my|your) trial|upgrade|buy now/i.test(a[i].textContent || '')) a[i].setAttribute('data-sk-app-hide', '');
     }
   }
 
@@ -167,9 +196,9 @@
     if (SB) { try { SB.setStyle({ style: 'DARK' }); SB.setBackgroundColor && SB.setBackgroundColor({ color: '#042D7C' }); } catch (e) {} }
   }
 
-  function ready() { hidePriceTalk(); fixLinks(); wire(); }
+  function ready() { hidePriceTalk(); fixLinks(); hideBars(); wire(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
   window.addEventListener('load', ready);
-  new MutationObserver(function () { clearTimeout(ready.t); ready.t = setTimeout(function () { hidePriceTalk(); fixLinks(); }, 120); })
+  new MutationObserver(function () { clearTimeout(ready.t); ready.t = setTimeout(function () { hidePriceTalk(); fixLinks(); hideBars(); }, 120); })
     .observe(root, { childList: true, subtree: true });
 })();

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Back to the Skilleaze CV app</title>
+<style>
+html,body{margin:0;height:100%;background:#042D7C;color:#fff;font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:28px;box-sizing:border-box;text-align:center}
+h1{font-size:21px;margin:0}p{margin:0;opacity:.85;line-height:1.5;max-width:320px}
+a{display:inline-block;background:#fff;color:#042D7C;font-weight:800;text-decoration:none;border-radius:14px;padding:14px 24px}
+</style></head>
+<body><main>
+<h1>Signed in</h1>
+<p>Taking you back to the Skilleaze CV app…</p>
+<a id="go" href="#">Open the app</a>
+</main>
+<script>
+(function(){
+  // Google sign-in for the iOS/Android app ends here, in the phone's browser.
+  // Pass the one-time code back to the app; the app finishes the sign-in on the page that started it.
+  var p=new URLSearchParams(location.search),q=new URLSearchParams();
+  ['code','error','error_description','next'].forEach(function(k){var v=p.get(k);if(v)q.set(k,v);});
+  var url='com.skilleaze.cvbuilder://auth?'+q.toString()+(location.hash||'');
+  document.getElementById('go').href=url;
+  location.replace(url);
+})();
+</script>
+</body></html>

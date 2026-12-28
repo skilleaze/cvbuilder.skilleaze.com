@@ -45,6 +45,7 @@ function page({ url, title, desc, h1, lead, eyebrow, trail, body, ld, open }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/SkilleazeCVApp/.test(navigator.userAgent)&&document.write('<script src="/app-bridge.js?v=1"><\\/script>')</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
@@ -122,7 +123,7 @@ const fixed = (x) => page({ url: x.url, title: x.title, desc: x.desc, h1: x.h1, 
 
 /* write */
 if (B.copyFrom) { // sites with no build step of their own: copy the site first, then add the pages
-  const skip = new Set([".git", ".vercel", "node_modules", "seo", "api", B.out, "supabase", "README.md", "vercel.json", ".vercelignore", ".gitignore"]);
+  const skip = new Set([".git", "mobile", ".github", ".vercel", "node_modules", "seo", "api", B.out, "supabase", "README.md", "vercel.json", ".vercelignore", ".gitignore"]);
   fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT, { recursive: true });
   for (const x of fs.readdirSync(ROOT)) if (!skip.has(x) && !/\.sql$/.test(x)) fs.cpSync(path.join(ROOT, x), path.join(OUT, x), { recursive: true });
 }

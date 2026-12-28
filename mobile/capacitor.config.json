@@ -1,0 +1,33 @@
+{
+  "appId": "com.skilleaze.cvbuilder",
+  "appName": "Skilleaze CV",
+  "webDir": "www",
+  "server": {
+    "url": "https://cvbuilder.skilleaze.com/?app=1",
+    "errorPath": "offline.html",
+    "allowNavigation": ["cvbuilder.skilleaze.com", "*.supabase.co"]
+  },
+  "appendUserAgent": "SkilleazeCVApp/1.0",
+  "backgroundColor": "#042D7C",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#042D7C",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#042D7C",
+      "overlaysWebView": false
+    }
+  },
+  "ios": {
+    "contentInset": "never",
+    "scheme": "Skilleaze CV",
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

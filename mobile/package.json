@@ -1,0 +1,28 @@
+{
+  "name": "skilleaze-cv-builder-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "iOS and Android app for cvbuilder.skilleaze.com (Capacitor shell around the live site)",
+  "scripts": {
+    "sync": "cap sync",
+    "assets": "capacitor-assets generate --iconBackgroundColor '#042D7C' --iconBackgroundColorDark '#042D7C' --splashBackgroundColor '#042D7C' --splashBackgroundColorDark '#042D7C'",
+    "android:debug": "cap sync android && cd android && ./gradlew assembleDebug",
+    "android:release": "cap sync android && cd android && ./gradlew bundleRelease assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/network": "^9.0.3",
+    "@capacitor/share": "^9.0.3",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/ios": "^9.2.1"
+  }
+}

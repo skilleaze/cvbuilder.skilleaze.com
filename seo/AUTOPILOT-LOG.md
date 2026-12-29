@@ -10,7 +10,7 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 ## Needs browser (signed-in Chrome, about once a week)
 - Done 2026-12-26 (skilleaze.com@gmail.com): Search Console already had the domain property cvbuilder.skilleaze.com (verified, no extra file needed). Submitted sitemap.xml (5 URLs, success), sitemap-cities.xml (99 URLs, success), sitemap-guides.xml (first try "couldn't fetch", file is live with 200: re-check next week and resubmit if still failing). Requested indexing for /, /about, /ats-score-checker, /europass-cv-builder, /tailor.
 - Done 2026-12-26: Bing Webmaster Tools (same Google account) imported cvbuilder.skilleaze.com from Search Console; all 3 sitemaps submitted. IndexNow key live, first ping of 108 URLs returned 202.
-- Next: re-check sitemap-guides.xml in Search Console; look at Pages report after 2 weeks.
+- Next: resubmit sitemap-guides.xml in Search Console (checked 2026-12-29 from the cloud: valid XML, 4 URLs, 200, application/xml, so the first "couldn't fetch" was likely a one-off); look at the Pages report after 2 weeks; ask the 3 test questions in ChatGPT, Gemini, Copilot and Perplexity (needs sign-in).
 
 ## State
 - WAVE = 1 (8 cities open: Mangalore, Dubai, Bangalore, Kochi, Abu Dhabi, Sharjah, Udupi, Puttur), LIVE_BATCH = 1. Wave 1 published 2026-12-26.
@@ -40,6 +40,7 @@ Mix from section 6: 2 teach, 1 product, 1 guide link, 1 question. Facts only fro
 - What is CVBuilder.Skilleaze?
 | Month | ChatGPT | Claude | Gemini | Copilot | Perplexity | Sites quoted |
 |---|---|---|---|---|---|---|
+| 2026-12 (web search only, 29 Dec) | not checked | not named | not checked | not checked | not checked | ATS builder: novoresume, adobe express, toptal, jobscan, zety, visualcv, rezi, cvowl, geekflare. Europass: europass.europa.eu, eures.europa.eu. Our name: no results yet (site 3 days live). |
 
 ## Listings
 | Site | Address | Status | Last checked |
@@ -49,6 +50,9 @@ Mix from section 6: 2 teach, 1 product, 1 guide link, 1 question. Facts only fro
 | LinkedIn company page, Facebook page, Crunchbase, Trustpilot, Product Hunt, G2, Capterra, AlternativeTo, SaaSHub | none found | text prepared in seo/LISTINGS.md, waiting for Muneez's yes | 2026-12-26 |
 
 ## Runs
+- 2026-12-29 Tue, second run asked for by Muneez (do everything that needs no sign-in): /zzC.html checked: canonical already points to the home page and it is not in any sitemap, so Google folds it into the home page; no change needed (admin pages already noindex). Closed for Wednesday.
+- Added the "in short" direct answer (49 to 58 words), a sharper title and description, and new true questions to the other 7 service hubs (ats-cv-builder, cv-templates, resume-templates, europass-cv, ai-resume-builder, student-cv-maker, cv-format); all 10 hubs now have one. 10 pages changed today, the daily limit. Checked phone and desktop, live 200, sent via IndexNow.
+- First AI-search check by web search: not named yet for any test question (expected at 3 days); quoted sites are in the table above. Signed-in jobs (Search Console resubmit, ChatGPT/Gemini/Copilot/Perplexity checks, listings) stay under Needs browser: no signed-in browser in a cloud run.
 - 2026-12-29 Tue 07:04 scheduled run (improve 3 pages): 2-min check ok (site, robots.txt, 3 sitemaps, llms.txt, /about, all 108 sitemap URLs 200; build ok, 99 SEO pages, 113 HTML files). No view/click data yet (site 3 days live, Search Console needs the browser), so picked the 3 highest-volume service hubs instead.
 - Improved /services/cv-maker, /services/resume-builder, /services/ats-resume-checker: sharper title and description, a 50 to 58 word direct answer at the top ("... in short", section 4 step 2), and 1 to 2 new true questions each (new optional hubTitle/hubDesc/answer/hubFaqs fields, hub pages only). Checked phone and desktop, live 200, sent via IndexNow (200).
 - Next Tuesday: use Search Console views/clicks once the browser check has data; the other 7 hubs still lack a direct answer. Still open for Wednesday: /zzC.html shares title and description with /ats-cv-builder.

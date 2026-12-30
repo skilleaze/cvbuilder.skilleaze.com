@@ -5,6 +5,7 @@ Newest entries at the top. Three lines per run. Never write passwords, keys or c
 ## Needs Muneez
 - Answer the 4 questions in AUTOPILOT.md section 10 (trial + 99 templates still right? point skilleaze.com tool pages here? which countries after batch 1? real results/photos/reviews we may use?).
 - Approve the business listing text and site list (see "Listings" below) before anything is created.
+- 2026-12-30: /GOOGLE-LOGIN.txt and /README.txt (internal setup notes, no passwords or keys) are open to anyone on the live site. May we stop serving them? Removing live files needs your yes.
 - Say yes (or change) the social plan for 28 Dec to 1 Jan below. Nothing is scheduled by this task until you have seen a first week; your daily promo task in Metricool (skilleaze.global) keeps posting as before.
 
 ## Needs browser (signed-in Chrome, about once a week)
@@ -50,6 +51,9 @@ Mix from section 6: 2 teach, 1 product, 1 guide link, 1 question. Facts only fro
 | LinkedIn company page, Facebook page, Crunchbase, Trustpilot, Product Hunt, G2, Capterra, AlternativeTo, SaaSHub | none found | text prepared in seo/LISTINGS.md, waiting for Muneez's yes | 2026-12-26 |
 
 ## Runs
+- 2026-12-30 Wed 07:04 scheduled run (technical): 2-min check ok (site, robots.txt, 3 sitemaps, llms.txt, /about, all 108 sitemap URLs 200, home 0.12s; build ok, 99 SEO pages, 113 HTML files). Audit of dist/: no broken internal links, all JSON-LD parses, no "undefined" or {city}, titles/descriptions/canonicals unique (only /zzC, already folded into home).
+- Speed: the white logo on every page was a 2532x560 PNG (179 KB) shown 30px high; resized to 543x120 (15 KB), same look at phone and desktop size. 0 pages changed, live 200, sent via IndexNow. Not indexed check needs Search Console (browser).
+- Noted, not changed: the 99 SEO pages' logo img has no width/height (CSS sets height, so small shift only; fixing it touches 99 pages, over the daily limit); app pages /ats-score-checker and /europass-cv-builder hold several H1s, one per app screen (app code, left as is); /GOOGLE-LOGIN.txt and /README.txt are public setup notes (no secrets) - see Needs Muneez.
 - 2026-12-29 Tue, second run asked for by Muneez (do everything that needs no sign-in): /zzC.html checked: canonical already points to the home page and it is not in any sitemap, so Google folds it into the home page; no change needed (admin pages already noindex). Closed for Wednesday.
 - Added the "in short" direct answer (49 to 58 words), a sharper title and description, and new true questions to the other 7 service hubs (ats-cv-builder, cv-templates, resume-templates, europass-cv, ai-resume-builder, student-cv-maker, cv-format); all 10 hubs now have one. 10 pages changed today, the daily limit. Checked phone and desktop, live 200, sent via IndexNow.
 - First AI-search check by web search: not named yet for any test question (expected at 3 days); quoted sites are in the table above. Signed-in jobs (Search Console resubmit, ChatGPT/Gemini/Copilot/Perplexity checks, listings) stay under Needs browser: no signed-in browser in a cloud run.

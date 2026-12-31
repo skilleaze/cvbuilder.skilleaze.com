@@ -100,6 +100,7 @@ function cityPage(c) {
 <section class="cp-sec cp-alt"><div class="cp-w"><h2>Choose what you need</h2>${links(SERVICES.map((s) => [inCity(s, c), `/${c.slug}/${s.slug}`]), "cp-cols")}</div></section>
 <section class="cp-sec"><div class="cp-w"><h2>${esc(B.useHead.replace("{city}", c.name))}</h2>${cards(uses(c))}</div></section>
 ${faqs(f)}
+${c.guides ? `<section class="cp-sec"><div class="cp-w"><h2>Guides for ${esc(c.name)}</h2>${links(c.guides)}</div></section>` : ""}
 <section class="cp-sec cp-alt"><div class="cp-w"><h2>Nearby and beyond</h2>${links([...nearby(c, 8).map((n) => [B.cityH1(n), "/" + n.slug]), ["All locations", "/locations"]], "cp-cols")}</div></section>`, ld: [faqLd(f)] });
 }
 const groups = () => [...new Set(live.map((c) => c.country))].map((n) => [n, live.filter((c) => c.country === n)]);

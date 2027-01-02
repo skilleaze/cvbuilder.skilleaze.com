@@ -96,7 +96,7 @@ ${faqs(f)}
 function cityPage(c) {
   const url = "/" + c.slug, h1 = B.cityH1(c), f = localQ(SERVICES[0], c);
   return page({ url, title: `${h1} | ${B.name}`, desc: trim(`${h1}. ${B.cityLead(c)} ${B.descEnd}`, 158), h1, lead: B.cityLead(c), eyebrow: c.country, trail: [["Home", "/"], ["Locations", "/locations"], [c.name, url]],
-    body: `<section class="cp-sec"><div class="cp-w cp-two"><h2>${esc(B.name)} in ${esc(c.name)}</h2><div>${localText(c, url)}</div></div></section>
+    body: `${c.answer ? `<section class="cp-sec cp-alt"><div class="cp-w cp-narrow"><h2>${esc(c.answer[0])}</h2><p>${esc(c.answer[1])}</p></div></section>` : ""}<section class="cp-sec"><div class="cp-w cp-two"><h2>${esc(B.name)} in ${esc(c.name)}</h2><div>${localText(c, url)}</div></div></section>
 <section class="cp-sec cp-alt"><div class="cp-w"><h2>Choose what you need</h2>${links(SERVICES.map((s) => [inCity(s, c), `/${c.slug}/${s.slug}`]), "cp-cols")}</div></section>
 <section class="cp-sec"><div class="cp-w"><h2>${esc(B.useHead.replace("{city}", c.name))}</h2>${cards(uses(c))}</div></section>
 ${faqs(f)}
